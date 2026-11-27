@@ -1,0 +1,297 @@
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101827;
+    color: #ffffff;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+header {
+    width: 100%;
+    text-align: center;
+
+    padding: 35px 20px;
+
+    background: #172438;
+    border-bottom: 2px solid #2563eb;
+}
+
+header h1 {
+    font-size: clamp(21px, 3vw, 30px);
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aab8cc;
+    font-size: clamp(13px, 2vw, 16px);
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+main {
+    flex: 1;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+/* =========================================
+   CARD PRINCIPAL
+========================================= */
+
+.container {
+    background: #1e2b40;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: clamp(22px, 5vw, 40px);
+
+    border-radius: 15px;
+    text-align: center;
+
+    border: 1px solid #33445f;
+
+    box-shadow: 0 10px 30px #00000050;
+}
+
+/* =========================================
+   ÍCONE
+========================================= */
+
+.icone {
+    font-size: clamp(35px, 6vw, 50px);
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   TÍTULOS E DESCRIÇÃO
+========================================= */
+
+.container h2 {
+    font-size: clamp(19px, 3vw, 24px);
+    margin-bottom: 12px;
+}
+
+.descricao {
+    color: #aab8cc;
+
+    font-size: clamp(13px, 2vw, 15px);
+
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   BOTÃO
+========================================= */
+
+button {
+    background: #2563eb;
+    color: white;
+
+    border: none;
+
+    padding: 15px 20px;
+
+    width: 100%;
+    min-height: 48px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+/* =========================================
+   INFORMAÇÕES DO SISTEMA
+========================================= */
+
+.informacoes {
+    margin-top: 30px;
+
+    text-align: left;
+
+    border-top: 1px solid #40516b;
+
+    padding-top: 20px;
+}
+
+.informacoes h3 {
+    margin-bottom: 15px;
+    color: #60a5fa;
+
+    font-size: 17px;
+}
+
+.informacoes p {
+    color: #cbd5e1;
+
+    margin-bottom: 12px;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    width: 100%;
+
+    background: #172438;
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 28px 15px;
+    }
+
+    main {
+        padding: 30px 20px;
+    }
+
+    .container {
+        max-width: 430px;
+    }
+
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 480px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .container {
+        padding: 25px 20px;
+        border-radius: 12px;
+    }
+
+    .informacoes {
+        margin-top: 25px;
+    }
+
+    .informacoes p {
+        font-size: 13px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 14px;
+    }
+
+    footer {
+        padding: 18px 12px;
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 350px) {
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    .container h2 {
+        font-size: 18px;
+    }
+
+    .descricao {
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================
+   TELAS NA HORIZONTAL
+========================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    main {
+        align-items: flex-start;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+}
